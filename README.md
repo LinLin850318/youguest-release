@@ -17,6 +17,24 @@ Releases               ← 每个版本的 APK 挂在这里
 3. `raw.githubusercontent.com/LinLin850318/ort-ui/main/config/ort-ui.json`（主仓库镜像）
 4. `gitee.com/Xie-2010/MoYun-UpdateService/raw/master/config/ort-ui.json`（国内兜底）
 
+## 当前发布的版本
+
+| 字段 | 值 |
+| --- | --- |
+| versionName | `0.0.1` |
+| versionCode | `173` |
+| 客机 | Ubuntu 24.04 **amd64** 桌面版，内置 88 MB，经 Box64 转换 |
+| APK | 147,492,052 B · sha256 `255c98a7ac8dabdb87bf582447744a1efc32df089e73ec984acea951765fed13` |
+
+`config/ort-ui.json` 里对应用户能看到的三个字段：
+
+- `describe` — 应用「关于/更新」卡片上的一句话，现在是"PRoot + Box64 跑 x86_64 Ubuntu 24.04 桌面"；
+- `title` / `versionName` — 卡片标题与版本；
+- `changelog` — 展开后显示的更新说明（Markdown），直接抄 `CHANGELOG-0.0.1.md`。
+
+注意 `versionCode` 是**唯一**的比较依据：配置里的值比手机上的小，应用就只显示"已最新"，
+这也是之前在真机上看到 "0.0.1（vc171）已最新"、配置却停在 0.0.9（vc164）的原因。
+
 ## 发一版
 
 ```bash
